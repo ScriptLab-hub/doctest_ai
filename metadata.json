@@ -1,0 +1,5 @@
+{
+  "name": "DocTest AI",
+  "description": "Upload up to 10 PDF documents to generate and take tests based on their content.",
+  "requestFramePermissions": []
+}
